@@ -7,6 +7,7 @@ import { connectToDB } from "./app/libs/db";
 import User from "./app/libs/models/User";
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
+  trustHost: true,
   providers: [
     Credentials({
       name: "Next.js Auth",
